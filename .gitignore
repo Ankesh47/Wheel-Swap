@@ -1,2 +1,8 @@
 node_modules
 BLOCKED_DATES_FEATURE.md
+
+# Environment variables
+client/.env
+server/.env
+.env
+*.env
